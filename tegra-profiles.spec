@@ -1,8 +1,8 @@
-%global candidate_kernel 7.3.8-300.8.tegra.va39.fc45.aarch64
+%global candidate_kernel 7.3.8-300.9.tegra.64k.va48.fc45.aarch64
 
 Name: tegra-profiles
 Version: 45.1
-Release: 17%{?dist}
+Release: 18%{?dist}
 Summary: Matched installation profiles for Fedora on Tegra
 License: GPL-2.0-only
 BuildArch: noarch
@@ -103,6 +103,9 @@ install -Dpm 0644 %{SOURCE2} %{buildroot}%{_datadir}/dnf5/repos.override.d/60-te
 %doc README.md
 
 %changelog
+* Mon Dec 21 2026 Tegra maintainers - 45.1-18
+- Select the 64 KiB VA48 kernel and matched CVSRAM-capable drivers and DTBs.
+
 * Sun Dec 20 2026 Tegra maintainers - 45.1-17
 - Provide board-specific automatic cooling in every Xavier profile.
 
